@@ -1,0 +1,32 @@
+{
+  "name": "darkstuff",
+  "displayName": "DarkStuff",
+  "description": "A mystical dark theme with deep purples, ethereal blues, and arcane accents",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.108.1"
+  },
+    "galleryBanner": {
+    "color": "#0d0221",
+    "theme": "dark"
+  },
+  "categories": [
+    "Themes"
+  ],
+    "keywords": [
+    "theme",
+    "dark",
+    "purple",
+    "magic",
+    "mystical"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "DarkStuff",
+        "uiTheme": "vs-dark",
+        "path": "./themes/DarkStuff-color-theme.json"
+      }
+    ]
+  }
+}

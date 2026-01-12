@@ -1,0 +1,326 @@
+{
+	"name": "DarkStuff",
+	"type": "dark",
+	"colors": {
+		// Editor colors
+		"editor.background": "#110920",
+		"editor.foreground": "#c77dff",
+		"editorCursor.foreground": "#351b49",
+		"editor.lineHighlightBackground": "#1a0b2e",
+		"editor.selectionBackground": "#3d1f6b",
+		"editor.selectionHighlightBackground": "#2d1552a8",
+		"editorLineNumber.foreground": "#7b2cbf",
+		"editorLineNumber.activeForeground": "#c77dff",
+		"editorGroupHeader.tabsBackground": "#240046",
+		// Sidebar colors
+		"sideBar.background": "#0a0118",
+		"sideBar.foreground": "#b695d8",
+		"sideBarTitle.foreground": "#e0aaff",
+		"sideBarSectionHeader.background": "#1a0b2e",
+		// Activity bar
+		"activityBar.background": "#06010d",
+		"activityBar.foreground": "#c77dff",
+		"activityBar.activeBorder": "#e0aaff",
+		"activityBarBadge.background": "#7b2cbf",
+		// Status bar
+		"statusBar.background": "#240046",
+		"statusBar.foreground": "#e0aaff",
+		"statusBar.noFolderBackground": "#10002b",
+		// Tab colors
+		"tab.activeBackground": "#1a0b2e",
+		"tab.inactiveBackground": "#0a0118",
+		"tab.activeForeground": "#e0aaff",
+		"tab.inactiveForeground": "#9d4edd",
+		"tab.border": "#240046",
+		// Panel colors
+		"panel.background": "#0d0221",
+		"panel.border": "#3d1f6b",
+		"panelTitle.activeForeground": "#c77dff",
+		// Terminal colors
+		"terminal.background": "#0d0221",
+		"terminal.foreground": "#d4c5f9",
+		"terminal.ansiBlack": "#0d0221",
+		"terminal.ansiBlue": "#5a67d8",
+		"terminal.ansiCyan": "#7dd3fc",
+		"terminal.ansiGreen": "#a78bfa",
+		"terminal.ansiMagenta": "#e879f9",
+		"terminal.ansiRed": "#f472b6",
+		"terminal.ansiWhite": "#e0aaff",
+		"terminal.ansiYellow": "#fbbf24",
+		"terminal.ansiBrightBlack": "#4c1d95",
+		"terminal.ansiBrightBlue": "#818cf8",
+		"terminal.ansiBrightCyan": "#a5f3fc",
+		"terminal.ansiBrightGreen": "#c4b5fd",
+		"terminal.ansiBrightMagenta": "#f0abfc",
+		"terminal.ansiBrightRed": "#f9a8d4",
+		"terminal.ansiBrightWhite": "#faf5ff",
+		"terminal.ansiBrightYellow": "#fde68a",
+		// Dropdown & input
+		"dropdown.background": "#1a0b2e",
+		"dropdown.border": "#7b2cbf",
+		"input.background": "#1a0b2e",
+		"input.border": "#7b2cbf",
+		"input.foreground": "#e0aaff",
+		// List colors
+		"list.activeSelectionBackground": "#3d1f6b",
+		"list.activeSelectionForeground": "#e0aaff",
+		"list.hoverBackground": "#2d1552",
+		"list.inactiveSelectionBackground": "#240046",
+		// Button colors
+		"button.background": "#7b2cbf",
+		"button.foreground": "#faf5ff",
+		"button.hoverBackground": "#9d4edd",
+		// Badge colors
+		"badge.background": "#c77dff",
+		"badge.foreground": "#0d0221",
+		// Scrollbar
+		"scrollbarSlider.background": "#1e103388",
+		"scrollbarSlider.hoverBackground": "#5a2f9daa",
+		"scrollbarSlider.activeBackground": "#7b2cbfbb",
+		// Peek view
+		"peekView.border": "#c77dff",
+		"peekViewEditor.background": "#1a0b2e",
+		"peekViewResult.background": "#0d0221",
+		// Git colors
+		"gitDecoration.modifiedResourceForeground": "#c77dff",
+		"gitDecoration.deletedResourceForeground": "#f472b6",
+		"gitDecoration.untrackedResourceForeground": "#a78bfa",
+		"gitDecoration.ignoredResourceForeground": "#6b21a8",
+		"gitDecoration.conflictingResourceForeground": "#fbbf24",
+		// Brackets
+		"editorBracketHighlight.foreground1": "#e879f9",
+		"editorBracketHighlight.foreground2": "#c77dff",
+		"editorBracketHighlight.foreground3": "#9d4edd",
+		"editorBracketHighlight.foreground4": "#7b2cbf",
+		"editorBracketHighlight.foreground5": "#5a189a",
+		"editorBracketHighlight.foreground6": "#3c096c",
+		"editorBracketHighlight.unexpectedBracket.foreground": "#ff006e",
+		"editorBracketMatch.background": "#3d1f6b",
+		"editorBracketMatch.border": "#c77dff",
+		//other
+		"titleBar.activeBackground": "#240046",
+		"titleBar.activeForeground": "#e0aaff",
+		"titleBar.inactiveBackground": "#10002b",
+		"titleBar.inactiveForeground": "#7b2cbf",
+		"titleBar.border": "#3d1f6b",
+		"menubar.selectionForeground": "#e0aaff",
+		"menubar.selectionBackground": "#3d1f6b",
+		"menubar.selectionBorder": "#c77dff",
+		"menu.foreground": "#e0aaff",
+		"menu.background": "#1a0b2e",
+		"menu.selectionForeground": "#faf5ff",
+		"menu.selectionBackground": "#7b2cbf",
+		"menu.selectionBorder": "#c77dff",
+		"menu.separatorBackground": "#3d1f6b",
+		// Indentations
+		"editorIndentGuide.background1": "#3d1f6b",
+		"editorIndentGuide.activeBackground1": "#e879f9",
+		"editorIndentGuide.activeBackground2": "#c77dff",
+		"editorIndentGuide.activeBackground3": "#9d4edd",
+		"editorIndentGuide.activeBackground4": "#7b2cbf",
+		"editorIndentGuide.activeBackground5": "#5a189a",
+		"editorIndentGuide.activeBackground6": "#3c096c",
+	},
+	"tokenColors": [
+		{
+			"name": "Comments - Mystical whispers",
+			"scope": [
+				"comment",
+				"punctuation.definition.comment"
+			],
+			"settings": {
+				"foreground": "#7b2cbf",
+				"fontStyle": "italic"
+			}
+		},
+		{
+			"name": "Keywords - Magical incantations",
+			"scope": [
+				"keyword",
+				"storage.type",
+				"storage.modifier"
+			],
+			"settings": {
+				"foreground": "#e879f9",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "Control flow - Spell casting",
+			"scope": [
+				"keyword.control",
+				"keyword.operator.new",
+				"keyword.other.important"
+			],
+			"settings": {
+				"foreground": "#f0abfc",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "Strings - Ancient scrolls",
+			"scope": [
+				"string",
+				"punctuation.definition.string"
+			],
+			"settings": {
+				"foreground": "#a78bfa"
+			}
+		},
+		{
+			"name": "Numbers - Arcane numerology",
+			"scope": [
+				"constant.numeric",
+				"constant.language"
+			],
+			"settings": {
+				"foreground": "#c4b5fd"
+			}
+		},
+		{
+			"name": "Functions - Ritual names",
+			"scope": [
+				"entity.name.function",
+				"support.function",
+				"meta.function-call"
+			],
+			"settings": {
+				"foreground": "#7dd3fc"
+			}
+		},
+		{
+			"name": "Classes - Sacred orders",
+			"scope": [
+				"entity.name.type",
+				"entity.name.class",
+				"support.class"
+			],
+			"settings": {
+				"foreground": "#fbbf24",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "Variables - Ethereal bindings",
+			"scope": [
+				"variable",
+				"entity.name.variable",
+				"support.variable"
+			],
+			"settings": {
+				"foreground": "#d4c5f9"
+			}
+		},
+		{
+			"name": "Properties - Mystical attributes",
+			"scope": [
+				"variable.other.property",
+				"support.type.property-name"
+			],
+			"settings": {
+				"foreground": "#e0aaff"
+			}
+		},
+		{
+			"name": "Operators - Magical symbols",
+			"scope": [
+				"keyword.operator",
+				"punctuation"
+			],
+			"settings": {
+				"foreground": "#c77dff"
+			}
+		},
+		{
+			"name": "Types - Elemental forms",
+			"scope": [
+				"support.type",
+				"entity.name.type.parameter"
+			],
+			"settings": {
+				"foreground": "#5a67d8"
+			}
+		},
+		{
+			"name": "Tags - Runes",
+			"scope": [
+				"entity.name.tag",
+				"punctuation.definition.tag"
+			],
+			"settings": {
+				"foreground": "#f472b6"
+			}
+		},
+		{
+			"name": "Attributes - Enchantments",
+			"scope": [
+				"entity.other.attribute-name"
+			],
+			"settings": {
+				"foreground": "#c77dff"
+			}
+		},
+		{
+			"name": "Invalid - Forbidden magic",
+			"scope": [
+				"invalid",
+				"invalid.illegal"
+			],
+			"settings": {
+				"foreground": "#ff006e",
+				"fontStyle": "italic underline"
+			}
+		},
+		{
+			"name": "JSON Keys - Grimoire entries",
+			"scope": [
+				"support.type.property-name.json",
+				"string.json support.type.property-name.json"
+			],
+			"settings": {
+				"foreground": "#e0aaff"
+			}
+		},
+		{
+			"name": "Markdown Headings - Chapter titles",
+			"scope": [
+				"markup.heading",
+				"entity.name.section.markdown"
+			],
+			"settings": {
+				"foreground": "#28f0be",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "Markdown Bold - Power words",
+			"scope": [
+				"markup.bold"
+			],
+			"settings": {
+				"foreground": "#f472b6",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "Markdown Italic - Whispered secrets",
+			"scope": [
+				"markup.italic"
+			],
+			"settings": {
+				"foreground": "#a78bfa",
+				"fontStyle": "italic"
+			}
+		},
+		{
+			"name": "Markdown Code - Spell fragments",
+			"scope": [
+				"markup.inline.raw",
+				"markup.fenced_code"
+			],
+			"settings": {
+				"foreground": "#7dd3fc"
+			}
+		}
+	]
+}

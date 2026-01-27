@@ -1,6 +1,8 @@
 # DarkStuff README
 
-A mystical VS Codium theme featuring deep purples, ethereal blues, and arcane accents. Perfect for night coding sessions with a magical atmosphere!
+A mystical VS Codium theme featuring deep purples, ethereal blues, and arcane accents. Perfect for night coding sessions with a magical atmosphere! 
+
+**Available with Open-VSX**
 
 ## Color Palette
 

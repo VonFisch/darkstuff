@@ -5,7 +5,7 @@
 		// Editor colors
 		"editor.background": "#110920",
 		"editor.foreground": "#c77dff",
-		"editorCursor.foreground": "#351b49",
+		"editorCursor.foreground": "#d4c5f9",
 		"editor.lineHighlightBackground": "#1a0b2e",
 		"editor.selectionBackground": "#3d1f6b",
 		"editor.selectionHighlightBackground": "#2d1552a8",

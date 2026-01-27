@@ -3,7 +3,7 @@
   "publisher": "VonFisch",
   "displayName": "DarkStuff",
   "description": "A mystical dark theme with deep purples, ethereal blues, and arcane accents",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "engines": {
     "vscode": "^1.0.0"
   },
